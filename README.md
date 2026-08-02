@@ -11,7 +11,7 @@ Number Game - игра "Угадай число"
 
 Цель игрока - угадать число от 1 до 10. Всего 5 попыток.
 
-Видео - [code2.MP3](https://github.com/user-attachments/files/30630802/code2.MP3)
+Видео - https://github.com/user-attachments/files/30630802/
 
 
 

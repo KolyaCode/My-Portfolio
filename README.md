@@ -6,7 +6,7 @@
 
 - [Bank](#bank)
 - [Number Game](#numbergame)
-- [Number Race](#numbaerrace)
+- [Number Race](#numberrace)
 - [Sea Battle](#sea_battle)
 
 ## Bank

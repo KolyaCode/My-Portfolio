@@ -5,8 +5,8 @@
 ## Навигация по проектам
 
 - [Bank](#bank)
-- [Number Game](#number_game)
-- [Number Race](#numbaer_race)
+- [Number Game](#numbergame)
+- [Number Race](#numbaerrace)
 - [Sea Battle](#sea_battle)
 
 ## Bank
